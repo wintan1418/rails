@@ -59,7 +59,7 @@ module ActiveModel
   #
   # ```
   # person = Person.new
-  # person.validate!            # => ["cannot be nil"]
+  # person.validate!
   # person.errors.full_messages # => ["name cannot be nil"]
   # # etc..
   # ```

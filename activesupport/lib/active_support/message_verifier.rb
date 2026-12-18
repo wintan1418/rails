@@ -208,8 +208,8 @@ module ActiveSupport
     #
     # Raises any error raised while decoding the signed message.
     #
-    #   incompatible_message = "test--dad7b06c94abba8d46a15fafaef56c327665d5ff"
-    #   verifier.verified(incompatible_message) # => TypeError: incompatible marshal file format
+    #   incompatible_message = "test--1aa349585ed7ecbd3b9c486a30067e395ca4b356"
+    #   verifier.verified(incompatible_message) # => RuntimeError: Unsupported serialization format
     #
     # ==== Options
     #

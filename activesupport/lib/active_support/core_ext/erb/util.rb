@@ -151,7 +151,7 @@ class ERB
     #
     # ```
     # xml_name_escape('1 < 2 & 3')
-    # # => "1___2___3"
+    # # => "____2___3"
     # ```
     #
     # It follows the requirements of the specification: https://www.w3.org/TR/REC-xml/#NT-Name
